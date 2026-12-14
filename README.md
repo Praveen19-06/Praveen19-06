@@ -2,12 +2,6 @@
 
 ## Hi there 👋
 
-### 🏅 Badges
-
-<sub>Click a badge to verify the credential</sub>
-
-<a href="https://www.credly.com/badges/a239aac1-20f3-43fa-b4fb-8a07469cd3bd/public_url" title="Cisco · Ethical Hacker"><img src="badges/cisco-ethical-hacker.png" alt="Cisco Ethical Hacker badge" width="100" /></a>
-
 ### 🐍 Contribution Activity
 
 <a href="https://github.com/Praveen19-06">
@@ -19,6 +13,12 @@
 </a>
 
 <sub>Auto-updated every 12 hours via GitHub Actions</sub>
+
+### 🏅 Badges
+
+<sub>Click a badge to verify the credential</sub>
+
+<a href="https://www.credly.com/badges/a239aac1-20f3-43fa-b4fb-8a07469cd3bd/public_url" title="Cisco · Ethical Hacker"><img src="badges/cisco-ethical-hacker.png" alt="Cisco Ethical Hacker badge" width="100" /></a>
 
 </div>
 
