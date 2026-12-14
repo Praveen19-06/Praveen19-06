@@ -2,7 +2,7 @@
 
 ## Hi there 👋
 
-### 🏅 Certifications
+### 🏅 Badges
 
 <sub>Click a badge to verify the credential</sub>
 
